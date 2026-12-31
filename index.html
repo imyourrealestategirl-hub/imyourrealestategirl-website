@@ -313,7 +313,7 @@ nav.links a:hover{color:var(--ink)}
           </div>
         </div>
         <div class="secondary-actions">
-          <a class="btn btn-line" href="#contact" id="home-value-btn">What is my house worth?</a>
+          <a class="btn btn-line" href="home-value.html">What is my house worth?</a>
           <a class="call-link" href="tel:4355189384">or call/text <strong>435-518-9384</strong></a>
         </div>
       </div>
@@ -501,12 +501,6 @@ document.querySelectorAll(".hood").forEach(btn => {
 document.getElementById("hood-close").addEventListener("click", () => dlg.close());
 document.getElementById("hood-cta").addEventListener("click", () => dlg.close());
 dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-document.getElementById("home-value-btn").addEventListener("click", () => {
-  const sel = document.getElementById("interest");
-  sel.value = "What is my house worth?";
-  const msg = document.getElementById("msg");
-  if (!msg.value) msg.placeholder = "Your home's address, plus anything I should know (updates, pool, RV parking...)";
-});
 </script>
 
 </body>
